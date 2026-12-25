@@ -1,0 +1,23 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local editor and OS files
+.vscode/
+.DS_Store
+
+# Input data: keep local until redistribution terms are checked
+/data/*.txt
+/data/*.sav
+/data/*.csv
+/data/*.npz
+!/data/Wei-README.txt
+
+# Large regenerable orbit-level output
+/passes.csv
+
+# Generated figures
+/*.png
+/*.pdf
