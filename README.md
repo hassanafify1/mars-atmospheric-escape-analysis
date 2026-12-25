@@ -30,6 +30,8 @@ The final sample contains 29,469 paired ion measurements across 1,376 distinct o
 
 ## Results
 
+![Regression results](regression_figure.png)
+
 | Estimated change in tailward flux | O⁺ | O₂⁺ |
 |---|---:|---:|
 | Doubling solar-wind pressure | +63.83% | +77.80% |
