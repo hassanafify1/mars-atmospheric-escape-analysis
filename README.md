@@ -47,9 +47,13 @@ Requirements: Python 3.11, pandas 2.x, NumPy, SciPy, and Matplotlib.
 
 Install the dependencies:
 
-`python -m pip install pandas numpy scipy matplotlib`
+`python -m pip install -r requirements.txt`
 
-Place the four input datasets in the `data/` directory, then run:
+The results and figure can be viewed without running the analysis. The prepared `data/oxygen.npz` input is included under CC BY 4.0.
+
+Obtain the remaining three input files from the sources listed in `DATA.md` and place them in `data/`. Verify the original snapshots with `(cd data && shasum -a 256 -c SHA256SUMS)`. Updated source downloads may have different checksums.
+
+Then run:
 
 `python analysis.py`
 

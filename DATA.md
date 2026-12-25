@@ -2,7 +2,7 @@
 
 ## Input Data
 
-The analysis uses four public MAVEN data products. The original input snapshots are stored in `data/`; their checksums are listed in `data/SHA256SUMS`.
+The analysis uses four public MAVEN data products. The original input snapshots are expected locally in `data/`; their checksums are listed in `data/SHA256SUMS`.
 
 | File | Source | Purpose |
 |---|---|---|
@@ -76,3 +76,5 @@ The analyzed dataset is conditional on paired tailward detections within the sel
 - [NASA PDS MAVEN archive](https://pds-ppi.igpp.ucla.edu/mission/MAVEN)
 
 The processed Wei dataset is provided under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The oxygen subset was adapted from the published products, and the original source README is retained. All other data retain their original source terms. No exclusive ownership of third-party data is claimed.
+
+The repository includes the adapted `oxygen.npz` subset under CC BY 4.0, credited to Guanchun Wei and colleagues. It contains selected paired oxygen-ion records converted from the source NetCDF products. The original [source README](data/Wei-README.txt) cites [Zenodo v1](https://doi.org/10.5281/zenodo.21132077); the later release is also cited above. The precise source release used for this subset has not been independently verified. The other three input snapshots are not distributed here.
